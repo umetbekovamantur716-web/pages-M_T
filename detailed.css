@@ -1,0 +1,369 @@
+/* Жалпы жөндөөлөр */
+.navbar {
+    width: 100%;
+    height: 80px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  }
+  
+  .nav-container {
+    width: 90%;
+    max-width: 1250px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; /* Лого солдо, меню оңдо */
+    align-items: center;
+  }
+  
+  /* Логотип */
+  .logo {
+    font-size: 24px;
+    font-weight: 800;
+    text-decoration: none;
+    color: #1A2B4C;
+    white-space: nowrap;
+  }
+  
+  .logo-accent {
+    color: #008489 !important;
+  }
+  
+  /* Desktop Меню */
+  .nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+  
+  .menu-list {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .menu-list a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    font-size: 20px;
+    transition: 0.3s;
+  }
+  
+  .menu-list a:hover {
+    color: #008489;
+  }
+  
+  /* Издөө тилкеси */
+  .search-box form {
+    display: flex;
+    align-items: center;
+    background: #f1f3f5;
+    padding: 4px 4px 4px 15px;
+    border-radius: 50px;
+  }
+  
+  .search-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    width: 140px;
+    font-size: 14px;
+  }
+  
+  .search-box button {
+    background: #008489;
+    color: #fff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  
+  /* Гамбургер жашыруу (Desktop) */
+  #menu-bar { display: none; }
+  .hamburger { display: none; cursor: pointer; flex-direction: column; gap: 6px; }
+  .bar { width: 28px; height: 3px; background: #008489; transition: 0.4s; }
+  
+  /* --- МОБИЛДИК ВЕРСИЯ (992px төмөн) --- */
+  @media (max-width: 992px) {
+    .hamburger { display: flex; }
+  
+    .nav-menu {
+      position: fixed;
+      top: 80px; 
+      right: -100%; /* Жашыруу */
+      width: 300px;
+      height: 100vh;
+      background: #fff;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 40px;
+      gap: 30px;
+      transition: 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+      box-shadow: -10px 0 30px rgba(0,0,0,0.1);
+    }
+  
+    /* Менюну ачуу */
+    #menu-bar:checked ~ .nav-menu {
+      right: 0;
+    }
+  
+    /* Тизмени вертикалдуу кылуу */
+    .menu-list {
+      flex-direction: column;
+      width: 100%;
+    }
+  
+    .menu-list a {
+      font-size: 18px;
+      padding: 10px 0;
+      border-bottom: 1px solid #f0f0f0;
+      display: block;
+    }
+  
+    /* Издөө тилкесин мобилдикке ылайыктоо */
+    .search-box { width: 100%; }
+    .search-box form { width: 100%; justify-content: space-between; }
+    .search-box input { width: 70%; }
+  
+    /* Гамбургерди X кылуу */
+    #menu-bar:checked ~ .hamburger .bar:nth-child(1) { transform: translateY(9px) rotate(45deg); }
+    #menu-bar:checked ~ .hamburger .bar:nth-child(2) { opacity: 0; }
+    #menu-bar:checked ~ .hamburger .bar:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
+  }
+  /* MENU END */
+  
+  
+
+/* MEGA CARD (Main Section) */
+.mega-card {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    background: white;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+}
+
+.visual-section { padding: 25px; background: #fafafa; }
+.main-viewport { position: relative; border-radius: 20px; overflow: hidden; height: 400px; }
+.hero-image { width: 100%; height: 100%; object-fit: cover; }
+
+.status-badge {
+    position: absolute; top: 15px; left: 15px;
+    background: var(--accent); padding: 5px 15px;
+    border-radius: 50px; font-weight: 700; font-size: 12px;
+}
+
+.thumbnail-bar { display: flex; gap: 15px; margin-top: 15px; }
+.t-item { width: 100px; height: 70px; border-radius: 12px; cursor: pointer; opacity: 0.6; transition: 0.3s; object-fit: cover; }
+.t-item.active { opacity: 1; border: 3px solid var(--primary); transform: translateY(-3px); }
+
+/* Control Section */
+.control-section { padding: 40px; display: flex; flex-direction: column; justify-content: space-between; }
+.display-title { font-size: 45px; font-weight: 800; margin: 5px 0; }
+.rating-box { color: var(--accent); margin-bottom: 15px; font-size: 14px; }
+.rating-box span { color: #666; margin-left: 10px; }
+
+.booking-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.full-width { grid-column: span 2; }
+
+.custom-counter {
+    display: flex; justify-content: space-between; align-items: center;
+    background: var(--dark); color: white; border-radius: 12px; padding: 10px;
+}
+
+.custom-counter button { background: none; border: none; color: white; font-size: 20px; padding: 0 15px; }
+
+.dark-input {
+    width: 100%; padding: 12px; border-radius: 12px;
+    border: 1px solid #ddd; background: #fff;
+}
+
+.package-group { display: flex; gap: 10px; }
+.p-btn {
+    flex: 1; padding: 12px; text-align: center; background: #f1f5f9;
+    border-radius: 12px; cursor: pointer; transition: 0.3s; font-weight: 600;
+}
+.p-btn.active { background: var(--primary); color: white; }
+
+.summary-section {
+    margin-top: 30px; display: flex; justify-content: space-between;
+    align-items: center; border-top: 1px solid #eee; padding-top: 20px;
+}
+
+#totalPrice { color: var(--primary); font-weight: 800; font-size: 32px; }
+
+.mega-button {
+    background: var(--primary); color: white; border: none;
+    padding: 15px 40px; border-radius: 50px; font-weight: 700; transition: 0.3s;
+}
+
+.mega-button:hover { transform: scale(1.05); box-shadow: 0 10px 20px rgba(0,132,137,0.3); }
+
+/* FEATURES CARD */
+.features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+.f-card { background: white; padding: 25px; border-radius: 20px; text-align: center; }
+.f-card i { font-size: 30px; color: var(--primary); margin-bottom: 15px; }
+
+/* <!-- down туйундогу кара  --> */
+.footer {
+    background-color: #0f172a;
+    color: #cbd5e1;
+    padding: 80px 0 30px;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  /* 2. БҮТҮН ФУТЕРДЕГИ ШИЛТЕМЕЛЕР (Көк түстү өчүрүү үчүн эң маанилүүсү) */
+  .footer a {
+    color: #cbd5e1 !important; /* Стандарттык түс ак-боз */
+    text-decoration: none !important; /* Асты сызылбайт */
+    transition: all 0.3s ease;
+  }
+  
+  /* Шилтеменин үстүнө чычканды алып барганда сары (алтын) түс */
+  .footer a:hover {
+    color: #ffc107 !important;
+  }
+  
+  .logo-footer {
+    font-family: 'Abril Fatface', cursive;
+    color: #fff !important;
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+  
+  .footer-desc {
+    line-height: 1.6;
+    font-size: 14px;
+  }
+  
+  .footer h5 {
+    color: #fff !important;
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 25px;
+    position: relative;
+  }
+  
+  /* Астындагы сары сызыкча */
+  .footer h5::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 40px;
+    height: 3px;
+    background: #ffc107;
+    border-radius: 2px;
+  }
+  
+  /* Тизмелерди кооздоо */
+  .footer-links {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-links li {
+    margin-bottom: 12px;
+    font-size: 14px;
+  }
+  
+  /* Социалдык иконкалар (Инстаграм ж.б.) */
+  .footer-socials {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+  }
+  
+  .social-icon {
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff !important;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-size: 13px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .social-icon:hover {
+    background: #008080 !important; /* Бирюза түсү */
+    transform: translateY(-3px);
+    color: #fff !important;
+    border-color: #008080 !important;
+  }
+  
+  /* Байланыш маалыматтары */
+  .contact-item {
+    margin-bottom: 15px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  /* Төмөнкү сызыкча (HR) */
+  .footer-hr {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin: 40px 0 20px;
+  }
+  
+  /* Эң астындагы тексттер */
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    font-size: 13px;
+    opacity: 0.7;
+  }
+  
+  .dev-name {
+    color: #ffc107;
+    font-weight: bold;
+  }
+  
+  /* --- МОБИЛДИК АДАПТАЦИЯ (Толукталган) --- */
+  @media (max-width: 768px) {
+    .footer {
+        padding: 50px 0 20px;
+        text-align: center;
+    }
+    
+    .footer h5::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    
+    .footer-socials {
+        justify-content: center;
+    }
+  
+    /* Телефондо тизмелерди даана көрсөтүү */
+    .footer-links li {
+        margin-bottom: 15px;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .contact-item {
+        justify-content: center;
+    }
+  }
+ 
+/* Mobile */
+@media (max-width: 992px) {
+    .mega-card { grid-template-columns: 1fr; }
+    .display-title { font-size: 32px; }
+    .control-section { padding: 25px; }
+}

@@ -8,209 +8,158 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
     <title>Manas Travel</title>
 </head>
 <body>
-    <!-- menu -->
 
+
+    <!-- фон -->
+     <div class="FON">
+    <!-- фон -->
+
+
+
+    <!-- menu -->
     <header class="navbar">
-        <div class="logo">
-            <span>Manas Travel</span>
-        </div>
-    
-        <nav>
-            <ul class="menu">
-                <li><a href="#" class="active">Главная</a></li>
-                <li><a href="all-tours.html">Туры</a></li>
-                <li><a href="#"> Каталог </a></li>
-                <li><a href="#">Направление</a></li>
-                <li><a href="#">О компании</a></li>
-                <li><a href="#">Контакты</a></li>
+        <div class="nav-container">
+          <a href="#" class="logo">
+            <span class="logo-accent">Manas</span> Travel
+          </a>
+      
+          <input type="checkbox" id="menu-bar">
+          <label for="menu-bar" class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </label>
+      
+          <nav class="nav-menu">
+            <ul class="menu-list">
+              <li><a href="index.html" class="active" >Главная</a></li>
+              <li><a href="all-tours.html">Туры</a></li>
+              <li><a href="detailed.html">Каталог</a></li>
+              <li><a href="#">Направления</a></li>
+              <li><a href="#about">О компании</a></li>
             </ul>
-        </nav>
-  
-        <div class="contacto">
-            <div class="contact">
-                <form class="d-flex align-items-center gap-2" role="search">
-                    <input class="form-control form-control-lg" type="search" placeholder="Поиск туров..." aria-label="Search">
-                    <button class="btn btn-warning btn-lg" type="submit"> Найти</button>
-                </form>
+      
+            <div class="search-box">
+              <form action="#">
+                <input type="text" placeholder="Поиск туров...">
+                <button type="submit">Найти</button>
+              </form>
             </div>
-            
+          </nav>
         </div>
-    </header>
+      </header>
     <!-- meny end -->
      
 
 <!-- header fon start-->
-<div id="headerSlider" class="carousel slide carousel-fade" data-bs-ride="carousel">
-
-    <!-- Индикаторлор -->
+<div id="mainTravelSlider" class="carousel slide carousel-fade" data-bs-ride="carousel">
     <div class="carousel-indicators">
-      <button type="button" data-bs-target="#headerSlider" data-bs-slide-to="0" class="active"></button>
-      <button type="button" data-bs-target="#headerSlider" data-bs-slide-to="1"></button>
-      <button type="button" data-bs-target="#headerSlider" data-bs-slide-to="2"></button>
-      <button type="button" data-bs-target="#headerSlider" data-bs-slide-to="3"></button>
+        <button type="button" data-bs-target="#mainTravelSlider" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#mainTravelSlider" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#mainTravelSlider" data-bs-slide-to="2"></button>
+        <button type="button" data-bs-target="#mainTravelSlider" data-bs-slide-to="3"></button>
     </div>
-  
-    <!-- Слайды -->
+
     <div class="carousel-inner">
-  
-      <!-- 1 -->
-      <div class="carousel-item active" style="height:450px; background:url('https://images.unsplash.com/photo-1528127269322-539801943592?w=1400') center/cover no-repeat;">
-        <div class="overlay d-flex align-items-center">
-          <div class="text-slide" style="left:50px; bottom:50px;">
-            <span class="badge bg-danger">🔥 Горящий тур!</span>
-            <h2>Пляжный отдых на озере Сары-Челек</h2>
-            <p>Белый песок, кристально чистая вода, идеальный отдых всей семьи.</p>
-            <h4>Туры от 450$</h4>
-            <div class="btn-group">
-              <a href="#tours" class="btn btn-warning">Подробнее</a>
-              <a href="#booking" class="btn btn-info text-white">Оставить заявку</a>
+        <div class="carousel-item active" style="background-image: url('https://images.unsplash.com/photo-1528127269322-539801943592?w=1400');">
+            <div class="slider-overlay">
+                <div class="promo-card">
+                    <div class="promo-badge">🔥 АКЦИЯ: Дагы 3 күн калды!</div>
+                    <h2>Сары-Челек көлү</h2>
+                    <p>Кыргызстандын берметине унутулгус саякат.</p>
+                    <div class="promo-price">болгону <span>$450</span></div>
+                    <div class="promo-buttons">
+                        <button class="btn btn-warning" onclick="openModal()">Бронировать</button>
+                        <button class="btn btn-outline-light" onclick="openModal()">Заявка калтыруу</button>
+                    </div>
+                </div>
             </div>
-          </div>
         </div>
-      </div>
-  
 
-      <!-- 2 -->
-      <div class="carousel-item active" style="height:450px; background:url('https://images.unsplash.com/photo-1528127269322-539801943592?w=1400') center/cover no-repeat;">
-        <div class="overlay d-flex align-items-center">
-          <div class="text-slide" style="left:50px; bottom:50px;">
-            <span class="badge bg-danger">🔥 Горящий тур!</span>
-            <h2>Пляжный отдых на озере Сары-Челек</h2>
-            <p>Белый песок, кристально чистая вода, идеальный отдых всей семьи.</p>
-            <h4>Туры от 450$</h4>
-            <div class="btn-group">
-              <a href="#tours" class="btn btn-warning">Подробнее</a>
-              <a href="#booking" class="btn btn-info text-white">Оставить заявку</a>
+        <div class="carousel-item" style="background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1400');">
+            <div class="slider-overlay">
+                <div class="promo-card">
+                    <div class="promo-badge">🎁 АКЦИЯ: Дагы 5 күн калды!</div>
+                    <h2>Арсланбоб токойлору</h2>
+                    <p>Дүйнөдөгү эң чоң жаңгак токоюна сейилдөө.</p>
+                    <div class="promo-price">болгону <span>$320</span></div>
+                    <div class="promo-buttons">
+                        <button class="btn btn-warning" onclick="openModal()">Бронировать</button>
+                        <button class="btn btn-outline-light" onclick="openModal()">Заявка калтыруу</button>
+                    </div>
+                </div>
             </div>
-          </div>
         </div>
-      </div>
 
+        <div class="carousel-item" style="background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1400');">
+            <div class="slider-overlay">
+                <div class="promo-card">
+                    <div class="promo-badge">⚡ ТЕЗ: Дагы 2 күн калды!</div>
+                    <h2>Соң-Көл жайлоосу</h2>
+                    <p>Чыныгы көчмөн жашоосун сезип келиңиз.</p>
+                    <div class="promo-price">болгону <span>$280</span></div>
+                    <div class="promo-buttons">
+                        <button class="btn btn-warning" onclick="openModal()">Бронировать</button>
+                        <button class="btn btn-outline-light" onclick="openModal()">Заявка калтыруу</button>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-      <!-- 3 -->
-      <div class="carousel-item" style="height:450px; background:url('https://images.unsplash.com/photo-1526772662000-3f88f10405ff') center/cover no-repeat;">
-        <div class="overlay d-flex align-items-center">
-          <div class="text-slide" style="left:50px; top:100px;">
-            <span class="badge bg-warning">🎁 Подарок включен</span>
-            <h2>Природный тур по ущельям Кыргызстана</h2>
-            <p>Незабываемые впечатления, профессиональный гид и уютные домики.</p>
-            <h4>Туры от 250$</h4>
-            <div class="btn-group">
-              <a href="#tours" class="btn btn-warning">Подробнее</a>
-              <a href="#booking" class="btn btn-info text-white">Оставить заявку</a>
+        <div class="carousel-item" style="background-image: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1400');">
+            <div class="slider-overlay">
+                <div class="promo-card">
+                    <div class="promo-badge">✨ АКЦИЯ: Бүгүн акыркы күн!</div>
+                    <h2>Ысык-Көл жээги</h2>
+                    <p>Алтын кум жана тунук суу сизге күтөт.</p>
+                    <div class="promo-price">болгону <span>$150</span></div>
+                    <div class="promo-buttons">
+                        <button class="btn btn-warning" onclick="openModal()">Бронировать</button>
+                        <button class="btn btn-outline-light" onclick="openModal()">Заявка калтыруу</button>
+                    </div>
+                </div>
             </div>
-          </div>
         </div>
-      </div>
-  
-      <!-- 4 -->
-      <div class="carousel-item" style="height:450px; background:url('https://images.unsplash.com/photo-1526772662000-3f88f10405ff') center/cover no-repeat;">
-        <div class="overlay d-flex align-items-center">
-          <div class="text-slide" style="left:50px; top:100px;">
-            <span class="badge bg-warning">🎁 Подарок включен</span>
-            <h2>Природный тур по ущельям Кыргызстана</h2>
-            <p>Незабываемые впечатления, профессиональный гид и уютные домики.</p>
-            <h4>Туры от 250$</h4>
-            <div class="btn-group">
-              <a href="#tours" class="btn btn-warning">Подробнее</a>
-              <a href="#booking" class="btn btn-info text-white">Оставить заявку</a>
-            </div>
-          </div>
-        </div>
-      </div>
-  
-  
     </div>
-  
-    <!-- Кнопкалар -->
-    <button class="carousel-control-prev" type="button" data-bs-target="#headerSlider" data-bs-slide="prev">
-      <span class="carousel-control-prev-icon" style="background-color: rgba(0,0,0,0.4); border-radius:50%;"></span>
-    </button>
-    <button class="carousel-control-next" type="button" data-bs-target="#headerSlider" data-bs-slide="next">
-      <span class="carousel-control-next-icon" style="background-color: rgba(0,0,0,0.4); border-radius:50%;"></span>
-    </button>
-  
-  </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#mainTravelSlider" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      
+      <button class="carousel-control-next" type="button" data-bs-target="#mainTravelSlider" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+</div>
 <!-- header-fon  end-->
 
- 
-<!-- поиск  -->
 
-<div class="container mt-5">
-    <div class="search-filter-card p-4 shadow-sm">
-        <h4 class="mb-4">🔍 Тур издөө</h4>
-        
-        <form class="row g-3">
-            <div class="col-md-3">
-                <label class="form-label small fw-bold">Каякка?</label>
-                <select class="form-select border-0 bg-light">
-                    <option selected>Өлкөнү тандаңыз</option>
-                    <option value="1">Турция</option>
-                    <option value="2">Египет</option>
-                    <option value="3">ОАЭ</option>
-                    <option value="4">Таиланд</option>
-                </select>
-            </div>
 
-            <div class="col-md-3">
-                <label class="form-label small fw-bold">Эс алуу түрү</label>
-                <select class="form-select border-0 bg-light">
-                    <option selected>Тандаңыз</option>
-                    <option>Пляж</option>
-                    <option>Тоо</option>
-                    <option>Экскурсия</option>
-                </select>
-            </div>
-
-            <div class="col-md-3">
-                <label class="form-label small fw-bold">Учуу шаары</label>
-                <div class="d-flex align-items-center mt-2 gap-3">
-                    <div class="form-check">
-                        <input class="form-check-input" type="radio" name="city" id="bishkek" checked>
-                        <label class="form-check-label" for="bishkek">Бишкек</label>
-                    </div>
-                    <div class="form-check">
-                        <input class="form-check-input" type="radio" name="city" id="almaty">
-                        <label class="form-check-label" for="almaty">Алматы</label>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-3 d-flex align-items-end">
-                <button type="button" class="btn btn-primary w-100 py-2 filter-btn">Издөө</button>
-            </div>
-        </form>
-    </div>
-</div>
-<!-- поиск  end -->
 
  <!-- BLOK   1-->  
-<div class="container my-5">
-    <h2 class="text-center mb-5">все туры</h2>
+ <div class="container my-5">
+    <h2 class="text-center mb-5">Популярдуу турлар</h2>
     
-    <div class="row g-4"> 
-        
-        <div class="col-lg-3 col-md-6 col-sm-12">
+    <div class="row g-3"> <div class="col-lg-3 col-md-6 col-6">
             <div class="carda shadow-sm">
                 <div class="img-zoom">
-                    <img src="https://kyrtag.kg/upload/iblock/1ab/1ab6e49ca103335dc1ac44d14fc2673a.jpg" alt="Арстанбап">
+                    <img src="https://kyrtag.kg/upload/iblock/1ab/1ab6e49ca103335dc1ac44d14fc2673a.jpg" alt="Арсланбап">
                 </div>
                 <div class="card-body">
-                    <h5 class="card-title">Арстанбап</h5>
+                    <h5 class="card-title">Арсланбап</h5>
                     <div class="tour-info">
                         <span class="info-item">📍 Жалал-Абад</span>
-                        <span class="info-item">📅⠀2026⠀⠀15-май</span>
+                        <span class="info-item">📅 15-май</span>
                     </div>
                     <p class="price">3 500 COM</p>
-                    <a href="" class="tour-btn">Подробнее</a>
+                    <a href="detailed.html" class="tour-btn">Кененирээк</a>
                 </div>
             </div>
         </div>
 
-        <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="col-lg-3 col-md-6 col-6">
             <div class="carda shadow-sm">
                 <div class="img-zoom">
                     <img src="https://kg.kabar.kg/site/assets/files/128100/sequence_02_00_03_34_06_still005.jpg" alt="Сары-Челек">
@@ -219,15 +168,15 @@
                     <h5 class="card-title">Сары-Челек</h5>
                     <div class="tour-info">
                         <span class="info-item">📍 Жалал-Абад</span>
-                        <span class="info-item">📅⠀2026:⠀⠀20-июнь</span>
+                        <span class="info-item">📅 20-июнь</span>
                     </div>
                     <p class="price">5 000 COM</p>
-                    <a href="" class="tour-btn">Подробнее</a>
+                    <a href="detailed.html" class="tour-btn">Кененирээк</a>
                 </div>
             </div>
         </div>
 
-        <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="col-lg-3 col-md-6 col-6">
             <div class="carda shadow-sm">
                 <div class="img-zoom">
                     <img src="https://www.kovinov.com/biblioteka/gory-mira/gimalai.jpg" alt="Дубай">
@@ -236,15 +185,15 @@
                     <h5 class="card-title">ОАЭ (Дубай)</h5>
                     <div class="tour-info">
                         <span class="info-item">📍 Дубай</span>
-                        <span class="info-item">📅⠀2026:⠀⠀10-июль</span>
+                        <span class="info-item">📅 10-июль</span>
                     </div>
                     <p class="price">55 000 COM</p>
-                    <a href="" class="tour-btn">Подробнее</a>
+                    <a href="detailed.html" class="tour-btn">Кененирээк</a>
                 </div>
             </div>
         </div>
 
-        <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="col-lg-3 col-md-6 col-6">
             <div class="carda shadow-sm">
                 <div class="img-zoom">
                     <img src="https://sputnik.kg/img/102080/70/1020807064_0:0:3888:2592_600x0_80_0_1_5077b09cafb558b3ad259ab169eb769e.jpg" alt="Таиланд">
@@ -253,122 +202,202 @@
                     <h5 class="card-title">Таиланд</h5>
                     <div class="tour-info">
                         <span class="info-item">📍 Пхукет</span>
-                        <span class="info-item">📅⠀2026⠀⠀ 05-август</span>
+                        <span class="info-item">📅 05-авг</span>
                     </div>
                     <p class="price">48 000 COM</p>
-                    <a href="" class="tour-btn">Подробнее</a>
+                    <a href="detailed.html" class="tour-btn">Кененирээк</a>
                 </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- BLOK  start 2--> 
+<div class="container my-5">    
+    <div class="row g-3"> <div class="col-lg-3 col-md-6 col-6">
+        <div class="carda shadow-sm">
+            <div class="img-zoom">
+                <img src="https://kyrtag.kg/upload/iblock/1ab/1ab6e49ca103335dc1ac44d14fc2673a.jpg" alt="Арсланбап">
+            </div>
+            <div class="card-body">
+                <h5 class="card-title">Арсланбап</h5>
+                <div class="tour-info">
+                    <span class="info-item">📍 Жалал-Абад</span>
+                    <span class="info-item">📅 15-май</span>
+                </div>
+                <p class="price">3 500 COM</p>
+                <a href="detailed.html" class="tour-btn">Кененирээк</a>
             </div>
         </div>
     </div>
-</div>
-
-
-<!-- BLOK  start 2--> 
-<div class="container my-5">         
-    <div class="row g-4">             
-        <div class="col-lg-3 col-md-6 col-sm-12">
-            <div class="carda shadow-sm">
-                        <div class="img-zoom">
-                            <img src="https://kyrtag.kg/upload/iblock/1ab/1ab6e49ca103335dc1ac44d14fc2673a.jpg" alt="Арстанбап">
-                        </div>
-                        <div class="card-body">
-                            <h5 class="card-title">Арстанбап</h5>
-                            <div class="tour-info">
-                                <span class="info-item">📍 Жалал-Абад</span>
-                                <span class="info-item">📅⠀2026⠀⠀15-май</span>
-                            </div>
-                            <p class="price">3 500 COM</p>
-                            <a href="" class="tour-btn">Подробнее</a>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="col-lg-3 col-md-6 col-sm-12">
-                    <div class="carda shadow-sm">
-                        <div class="img-zoom">
-                            <img src="https://kg.kabar.kg/site/assets/files/128100/sequence_02_00_03_34_06_still005.jpg" alt="Сары-Челек">
-                        </div>
-                        <div class="card-body">
-                            <h5 class="card-title">Сары-Челек</h5>
-                            <div class="tour-info">
-                                <span class="info-item">📍 Жалал-Абад</span>
-                                <span class="info-item">📅⠀2026:⠀⠀20-июнь</span>
-                            </div>
-                            <p class="price">5 000 COM</p>
-                            <a href="" class="tour-btn">Подробнее</a>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="col-lg-3 col-md-6 col-sm-12">
-                    <div class="carda shadow-sm">
-                        <div class="img-zoom">
-                            <img src="https://www.kovinov.com/biblioteka/gory-mira/gimalai.jpg" alt="Дубай">
-                        </div>
-                        <div class="card-body">
-                            <h5 class="card-title">ОАЭ (Дубай)</h5>
-                            <div class="tour-info">
-                                <span class="info-item">📍 Дубай</span>
-                                <span class="info-item">📅⠀2026:⠀⠀10-июль</span>
-                            </div>
-                            <p class="price">55 000 COM</p>
-                            <a href="" class="tour-btn">Подробнее</a>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="col-lg-3 col-md-6 col-sm-12">
-                    <div class="carda shadow-sm">
-                        <div class="img-zoom">
-                            <img src="https://sputnik.kg/img/102080/70/1020807064_0:0:3888:2592_600x0_80_0_1_5077b09cafb558b3ad259ab169eb769e.jpg" alt="Таиланд">
-                        </div>
-                        <div class="card-body">
-                            <h5 class="card-title">Таиланд</h5>
-                            <div class="tour-info">
-                                <span class="info-item">📍 Пхукет</span>
-                                <span class="info-item">📅⠀2026⠀⠀ 05-август</span>
-                            </div>
-                            <p class="price">48 000 COM</p>
-                            <a href="" class="tour-btn">Подробнее</a>
-                        </div>
-                    </div>
-                </div>
-                
+    
+    <div class="col-lg-3 col-md-6 col-6">
+        <div class="carda shadow-sm">
+            <div class="img-zoom">
+                <img src="https://kg.kabar.kg/site/assets/files/128100/sequence_02_00_03_34_06_still005.jpg" alt="Сары-Челек">
             </div>
-            <div class="all-tour">
-                <a href="all-tours.html" class="tour-btn">«Просмотреть все туры»</a>
+            <div class="card-body">
+                <h5 class="card-title">Сары-Челек</h5>
+                <div class="tour-info">
+                    <span class="info-item">📍 Жалал-Абад</span>
+                    <span class="info-item">📅 20-июнь</span>
+                </div>
+                <p class="price">5 000 COM</p>
+                <a href="detailed.html" class="tour-btn">Кененирээк</a>
             </div>
         </div>
+    </div>
+    
+    <div class="col-lg-3 col-md-6 col-6">
+        <div class="carda shadow-sm">
+            <div class="img-zoom">
+                <img src="https://www.kovinov.com/biblioteka/gory-mira/gimalai.jpg" alt="Дубай">
+            </div>
+            <div class="card-body">
+                <h5 class="card-title">ОАЭ (Дубай)</h5>
+                <div class="tour-info">
+                    <span class="info-item">📍 Дубай</span>
+                    <span class="info-item">📅 10-июль</span>
+                </div>
+                <p class="price">55 000 COM</p>
+                <a href="detailed.html" class="tour-btn">Кененирээк</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-lg-3 col-md-6 col-6">
+        <div class="carda shadow-sm">
+            <div class="img-zoom">
+                <img src="https://sputnik.kg/img/102080/70/1020807064_0:0:3888:2592_600x0_80_0_1_5077b09cafb558b3ad259ab169eb769e.jpg" alt="Таиланд">
+            </div>
+            <div class="card-body">
+                <h5 class="card-title">Таиланд</h5>
+                <div class="tour-info">
+                    <span class="info-item">📍 Пхукет</span>
+                    <span class="info-item">📅 05-авг</span>
+                </div>
+                <p class="price">48 000 COM</p>
+                <a href="detailed.html" class="tour-btn">Кененирээк</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="all-tour-container">
+        <a href="all-tours.html" class="view-all-btn">Бардык турларды көрүү</a>
+    </div>
+    
+</div>
 <!-- BLOK  end 2 --> 
 
 
-<!-- down туйундогу кара  -->
-<footer class="footer mt-5">
-    <div class="container">
-        <div class="row">
-            <div class="col-md-4 mb-4">
-                <h3 class="logo-footer">Manas Travel</h3>
-                <p>Жалал-Абад шаарындагы эң ишенимдүү туристтик агенттик. Биз сиздин эс алууңузду унутулгус кылабыз.</p>
+
+
+<!-- about start -->
+<section id="about" class="about-section">
+    <div class="about-hero">
+        <div class="about-glass-card">
+            <span class="brand-badge">Manas Travel</span>
+            <h2>Биз жөнүндө</h2>
+            <p>
+                Манас шаарындагы заманбап туристтик агенттик. 
+                Биз Кыргызстан ичинде жана чет өлкөлөргө унутулгус саякаттарды уюштурабыз. 
+                Ар бир кардар үчүн комфорт, коопсуздук жана эң мыкты баалар!
+            </p>
+        </div>
+    </div>
+
+    <div class="container mt-5">
+        <div class="services-grid">
+            <div class="service-item">
+                <div class="service-icon">⛰️</div>
+                <h3>Кыргызстан боюнча</h3>
+                <p>Ысык-Көл, Арсланбап, Сары-Челек, Ош</p>
             </div>
-            <div class="col-md-4 mb-4">
-                <h5>Байланыш</h5>
-                <p>📞 +996 553 414 929</p>
-                <p>📍 Жалал-Абад ш., Ленин көчөсү</p>
-                <p>✉ info@almazbekov__2</p>
+            <div class="service-item">
+                <div class="service-icon">✈️</div>
+                <h3>Чет өлкөгө турлар</h3>
+                <p>Түркия, Дубай, Казакстан, Россия</p>
             </div>
-            <div class="col-md-4 mb-4 text-center">
-                <h5>Биз социалдык тармактарда</h5>
-                <div class="d-flex justify-content-center gap-3 mt-3">
-                    <span class="fs-3">Instagram</span>
+            <div class="service-item">
+                <div class="service-icon">🚌</div>
+                <h3>Комфорттуу транспорт</h3>
+                <p>Ыңгайлуу автобустар жана тажрыйбалуу айдоочулар</p>
+            </div>
+        </div>
+
+        <div class="info-row">
+            <div class="why-us">
+                <h2 class="section-title">Эмне үчүн биз?</h2>
+                <div class="why-grid">
+                    <div class="why-chip">✔ Мыкты баалар</div>
+                    <div class="why-chip">✔ Коопсуздук</div>
+                    <div class="why-chip">✔ Тажрыйбалуу гиддер</div>
+                    <div class="why-chip">✔ Заманбап сервис</div>
+                    <div class="why-chip">✔ Тез каттоо</div>
+                    <div class="why-chip">✔ Жакшы сын-пикирлер</div>
+                </div>
+            </div>
+
+            <div class="stats-box">
+                <div class="stat-item">
+                    <h3>500+</h3>
+                    <p>Кардарлар</p>
+                </div>
+                <div class="stat-item">
+                    <h3>50+</h3>
+                    <p>Турлар</p>
+                </div>
+                <div class="stat-item">
+                    <h3>5+</h3>
+                    <p>Жылдык тажрыйба</p>
                 </div>
             </div>
         </div>
-        <hr>
-        <p class="text-center opacity-50 small">© 2026 Manas Travel. Бардык укуктар корголгон.</p>
+
+        <div class="map-section">
+            <h2 class="section-title">Биз картада</h2>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2924.1234567890123!2d73.00000000000001!3d42.00000000000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1234567890abcdef%3A0xabcdef1234567890!2sManas%20Travel%20Office!5e0!3m2!1sen!2skg!4v1700000000000" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+<!-- about end -->
+
+
+
+<!--fon  -->
+</div>
+<!-- fon -->
+
+  
+<footer class="footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <h3 class="logo-footer">Manas Travel</h3>
+                <p>Жалал-Абаддагы ишенимдүү агенттик. Дүйнөнү биз менен ачыңыз.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-icon">Instagram</a>
+                    <a href="#" class="social-icon">WhatsApp</a>
+                </div>
+            </div>
+            <div class="col-md-4 text-md-center">
+                <h5>Байланыш</h5>
+                <p>📞 +996 553 414 929</p>
+                <p>📍 Жалал-Абад ш., Ленин көчөсү</p>
+            </div>
+            <div class="col-md-4 text-md-end">
+                <h5>Иштөө убактысы</h5>
+                <p>Дүйшөмбү - Ишемби: 09:00 - 18:00</p>
+                <p>© 2026 Бардык укуктар корголгон.</p>
+            </div>
+        </div>
     </div>
 </footer>
+
 <!-- down туйундогу кара   end-->
+
+
+<!-- заявка -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
