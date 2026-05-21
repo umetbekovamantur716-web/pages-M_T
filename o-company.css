@@ -1,0 +1,459 @@
+/* Жалпы жөндөөлөр */
+.navbar {
+    width: 100%;
+    height: 80px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  }
+  
+  .nav-container {
+    width: 90%;
+    max-width: 1250px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; /* Лого солдо, меню оңдо */
+    align-items: center;
+  }
+  
+  /* Логотип */
+  .logo {
+    font-size: 24px;
+    font-weight: 800;
+    text-decoration: none;
+    color: #1A2B4C;
+    white-space: nowrap;
+  }
+  
+  .logo-accent {
+    color: #008489 !important;
+  }
+  
+  /* Desktop Меню */
+  .nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+  
+  .menu-list {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .menu-list a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    font-size: 20px;
+    transition: 0.3s;
+  }
+  
+  .menu-list a:hover {
+    color: #008489;
+  }
+  
+  /* Издөө тилкеси */
+  .search-box form {
+    display: flex;
+    align-items: center;
+    background: #f1f3f5;
+    padding: 4px 4px 4px 15px;
+    border-radius: 50px;
+  }
+  
+  .search-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    width: 140px;
+    font-size: 14px;
+  }
+  
+  .search-box button {
+    background: #008489;
+    color: #fff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  
+  /* Гамбургер жашыруу (Desktop) */
+  #menu-bar { display: none; }
+  .hamburger { display: none; cursor: pointer; flex-direction: column; gap: 6px; }
+  .bar { width: 28px; height: 3px; background: #008489; transition: 0.4s; }
+  
+  /* --- МОБИЛДИК ВЕРСИЯ (992px төмөн) --- */
+  @media (max-width: 992px) {
+    .hamburger { display: flex; }
+  
+    .nav-menu {
+      position: fixed;
+      top: 80px; 
+      right: -100%; /* Жашыруу */
+      width: 300px;
+      height: 100vh;
+      background: #fff;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 40px;
+      gap: 30px;
+      transition: 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+      box-shadow: -10px 0 30px rgba(0,0,0,0.1);
+    }
+  
+    /* Менюну ачуу */
+    #menu-bar:checked ~ .nav-menu {
+      right: 0;
+    }
+  
+    /* Тизмени вертикалдуу кылуу */
+    .menu-list {
+      flex-direction: column;
+      width: 100%;
+    }
+  
+    .menu-list a {
+      font-size: 18px;
+      padding: 10px 0;
+      border-bottom: 1px solid #f0f0f0;
+      display: block;
+    }
+  
+    /* Издөө тилкесин мобилдикке ылайыктоо */
+    .search-box { width: 100%; }
+    .search-box form { width: 100%; justify-content: space-between; }
+    .search-box input { width: 70%; }
+  
+    /* Гамбургерди X кылуу */
+    #menu-bar:checked ~ .hamburger .bar:nth-child(1) { transform: translateY(9px) rotate(45deg); }
+    #menu-bar:checked ~ .hamburger .bar:nth-child(2) { opacity: 0; }
+    #menu-bar:checked ~ .hamburger .bar:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
+  }
+  /* MENU END */
+  
+
+/* =======================
+   ОБЩИЕ СТИЛИ
+======================= */
+.py-100 {
+    padding: 100px 0;
+}
+
+.fw-800 {
+    font-weight: 800;
+}
+
+.outline {
+    color: transparent;
+    -webkit-text-stroke: 1px #0f172a;
+}
+
+
+/* =======================
+   HERO SPLIT
+======================= */
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.tag {
+    background: #10b981;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.desc {
+    font-size: 18px;
+    color: #64748b;
+    margin: 20px 0;
+}
+
+.stats-mini {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.stats-mini strong {
+    display: block;
+    font-size: 24px;
+    color: #10b981;
+}
+
+.stats-mini span {
+    font-size: 13px;
+    color: #94a3b8;
+    text-transform: uppercase;
+}
+
+
+/* IMAGES */
+.intro-images {
+    position: relative;
+    height: 450px;
+}
+
+.img-box {
+    position: absolute;
+    border-radius: 30px;
+    overflow: hidden;
+    border: 8px solid white;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.item-1 {
+    width: 280px;
+    height: 350px;
+    top: 0;
+    right: 0;
+    z-index: 2;
+}
+
+.item-2 {
+    width: 250px;
+    height: 300px;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+}
+
+
+/* =======================
+   FUN FACTS
+======================= */
+.bg-dark {
+    background: #0f172a;
+}
+
+.facts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+.fact-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 40px;
+    border-radius: 30px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.fact-card .icon {
+    font-size: 40px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.fact-card h3 {
+    color: #10b981;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.fact-card p {
+    color: #94a3b8;
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* =======================
+   MOSAIC GALLERY
+======================= */
+.gallery-mosaic {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 200px);
+    gap: 15px;
+}
+
+.m-item {
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+.m-item:hover {
+    transform: scale(0.98);
+    opacity: 0.9;
+}
+
+.large {
+    grid-row: span 2;
+    grid-column: span 2;
+}
+
+.wide {
+    grid-column: span 2;
+}
+
+
+/* =======================
+   PRINCIPLES
+======================= */
+.p-item {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.p-item i {
+    font-size: 24px;
+    color: #10b981;
+    background: rgba(16, 185, 129, 0.1);
+    padding: 15px;
+    border-radius: 15px;
+    height: fit-content;
+}
+
+.p-item h4 {
+    font-weight: 800;
+}
+
+
+/* =======================
+   BUTTON
+======================= */
+.btn-main {
+    background: #10b981;
+    color: white;
+    padding: 15px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-main:hover {
+    background: #059669;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(16, 185, 129, 0.3);
+}
+
+
+/* =======================
+   RESPONSIVE
+======================= */
+@media (max-width: 992px) {
+
+    .intro-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .stats-mini {
+        justify-content: center;
+    }
+
+    .intro-images {
+        height: 350px;
+        width: 300px;
+        margin: 40px auto;
+    }
+
+    .gallery-mosaic {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* <!-- down туйундогу кара  --> */
+.footer {
+    background-color: #0f172a; /* Кочкул көк түс */
+    color: #cbd5e1;
+    padding: 70px 0 50px;
+    margin-top: 50px;
+  }
+  
+  .logo-footer {
+    color: #ffffff !important;
+    font-weight: 800;
+    font-size: 26px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+  }
+  
+  .footer-heading {
+    color: #ffffff !important;
+    font-weight: 700;
+    margin-bottom: 25px;
+    position: relative;
+    display: inline-block;
+  }
+  
+  /* Темалардын астындагы сары сызыкча */
+  .footer-heading::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -8px;
+    width: 40px;
+    height: 2px;
+    background: #ffc107;
+    transform: translateX(-50%);
+  }
+  
+  .footer-socials {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+  }
+  
+  .social-icon {
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff !important;
+    padding: 8px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .social-icon:hover {
+    background: #008080 !important;
+    transform: translateY(-3px);
+  }
+  
+  .contact-item {
+    margin-bottom: 10px;
+  }
+  
+  .copyright {
+    margin-top: 20px;
+    font-size: 13px;
+    opacity: 0.7;
+  }
+  
+  /* Мобилдик версия үчүн (телефондо блоктор биринин астына бири түшөт) */
+  @media (max-width: 768px) {
+    .col-md-4 {
+        margin-bottom: 40px;
+    }
+  }

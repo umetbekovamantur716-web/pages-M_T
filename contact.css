@@ -1,0 +1,248 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Жалпы жөндөөлөр */
+.navbar {
+  width: 100%;
+  height: 80px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.nav-container {
+  width: 90%;
+  max-width: 1250px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between; /* Лого солдо, меню оңдо */
+  align-items: center;
+}
+
+/* Логотип */
+.logo {
+  font-size: 24px;
+  font-weight: 800;
+  text-decoration: none;
+  color: #1A2B4C;
+  white-space: nowrap;
+}
+
+.logo-accent {
+  color: #008489 !important;
+}
+
+/* Desktop Меню */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.menu-list {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-list a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.menu-list a:hover {
+  color: #008489;
+}
+
+/* Издөө тилкеси */
+.search-box form {
+  display: flex;
+  align-items: center;
+  background: #f1f3f5;
+  padding: 4px 4px 4px 15px;
+  border-radius: 50px;
+}
+
+.search-box input {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 140px;
+  font-size: 14px;
+}
+
+.search-box button {
+  background: #008489;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Гамбургер жашыруу (Desktop) */
+#menu-bar { display: none; }
+.hamburger { display: none; cursor: pointer; flex-direction: column; gap: 6px; }
+.bar { width: 28px; height: 3px; background: #008489; transition: 0.4s; }
+
+/* --- МОБИЛДИК ВЕРСИЯ (992px төмөн) --- */
+@media (max-width: 992px) {
+  .hamburger { display: flex; }
+
+  .nav-menu {
+    position: fixed;
+    top: 80px; 
+    right: -100%; /* Жашыруу */
+    width: 300px;
+    height: 100vh;
+    background: #fff;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 40px;
+    gap: 30px;
+    transition: 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+    box-shadow: -10px 0 30px rgba(0,0,0,0.1);
+  }
+
+  /* Менюну ачуу */
+  #menu-bar:checked ~ .nav-menu {
+    right: 0;
+  }
+
+  /* Тизмени вертикалдуу кылуу */
+  .menu-list {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .menu-list a {
+    font-size: 18px;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+    display: block;
+  }
+
+  /* Издөө тилкесин мобилдикке ылайыктоо */
+  .search-box { width: 100%; }
+  .search-box form { width: 100%; justify-content: space-between; }
+  .search-box input { width: 70%; }
+
+  /* Гамбургерди X кылуу */
+  #menu-bar:checked ~ .hamburger .bar:nth-child(1) { transform: translateY(9px) rotate(45deg); }
+  #menu-bar:checked ~ .hamburger .bar:nth-child(2) { opacity: 0; }
+  #menu-bar:checked ~ .hamburger .bar:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
+}
+/* MENU END */
+
+/* Main Content */
+.main-content {
+  padding-top: 130px; /* Навбардын астынан орун калтырат */
+  padding-bottom: 60px;
+}
+
+.page-title {
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #1A2B4C;
+}
+
+.contact-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+  height: 100%;
+}
+
+.card-h {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.map-box img {
+  width: 100%;
+  height: 200px;
+  border-radius: 12px;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.info-details p {
+  font-size: 15px;
+  color: #444;
+  margin: 12px 0;
+}
+
+.info-details i {
+  width: 25px;
+  color: #008489;
+}
+
+/* Form */
+.form-control {
+  border: 1px solid #eee;
+  padding: 12px;
+  background: #fafafa;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 14px;
+  background: #ffc107;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.btn-submit:hover { background: #e0a800; }
+
+.benefit-list {
+  list-style: none;
+  padding: 0;
+}
+
+.benefit-list li {
+  font-size: 14px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Social */
+.social-block { margin-top: 50px; }
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  font-size: 30px;
+  margin-top: 15px;
+}
+
+.social-icons a { text-decoration: none; transition: 0.3s; }
+.social-icons a:hover { transform: translateY(-5px); }
+
+/* Footer */
+.footer {
+  background: #0d1117;
+  color: #fff;
+  padding: 60px 0 30px;
+  margin-top: 50px;
+}

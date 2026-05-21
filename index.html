@@ -12,14 +12,10 @@
     <title>Manas Travel</title>
 </head>
 <body>
-
-
     <!-- фон -->
      <div class="FON">
     <!-- фон -->
-
-
-
+ 
     <!-- menu -->
     <header class="navbar">
         <div class="nav-container">
@@ -38,9 +34,8 @@
             <ul class="menu-list">
               <li><a href="index.html" class="active" >Главная</a></li>
               <li><a href="all-tours.html">Туры</a></li>
-              <li><a href="detailed.html">Каталог</a></li>
-              <li><a href="#">Направления</a></li>
-              <li><a href="#about">О компании</a></li>
+              <li><a href="contact.html">Контакты</a></li>
+              <li><a href="o-company.html">О компании</a></li>
             </ul>
       
             <div class="search-box">
@@ -68,13 +63,12 @@
         <div class="carousel-item active" style="background-image: url('https://images.unsplash.com/photo-1528127269322-539801943592?w=1400');">
             <div class="slider-overlay">
                 <div class="promo-card">
-                    <div class="promo-badge">🔥 АКЦИЯ: Дагы 3 күн калды!</div>
+                    <div class="promo-badge"> АКЦИЯ: Дагы 3 күн калды!</div>
                     <h2>Сары-Челек көлү</h2>
                     <p>Кыргызстандын берметине унутулгус саякат.</p>
                     <div class="promo-price">болгону <span>$450</span></div>
                     <div class="promo-buttons">
-                        <button class="btn btn-warning" onclick="openModal()">Бронировать</button>
-                        <button class="btn btn-outline-light" onclick="openModal()">Заявка калтыруу</button>
+                        <button class="btn btn-outline-light btn-open-modal">Заявка калтыруу</button>
                     </div>
                 </div>
             </div>
@@ -83,13 +77,12 @@
         <div class="carousel-item" style="background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1400');">
             <div class="slider-overlay">
                 <div class="promo-card">
-                    <div class="promo-badge">🎁 АКЦИЯ: Дагы 5 күн калды!</div>
+                    <div class="promo-badge"> АКЦИЯ: Дагы 5 күн калды!</div>
                     <h2>Арсланбоб токойлору</h2>
                     <p>Дүйнөдөгү эң чоң жаңгак токоюна сейилдөө.</p>
                     <div class="promo-price">болгону <span>$320</span></div>
                     <div class="promo-buttons">
-                        <button class="btn btn-warning" onclick="openModal()">Бронировать</button>
-                        <button class="btn btn-outline-light" onclick="openModal()">Заявка калтыруу</button>
+                        <button class="btn btn-outline-light btn-open-modal">Заявка калтыруу</button>
                     </div>
                 </div>
             </div>
@@ -98,13 +91,12 @@
         <div class="carousel-item" style="background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1400');">
             <div class="slider-overlay">
                 <div class="promo-card">
-                    <div class="promo-badge">⚡ ТЕЗ: Дагы 2 күн калды!</div>
+                    <div class="promo-badge"> ТЕЗ: Дагы 2 күн калды!</div>
                     <h2>Соң-Көл жайлоосу</h2>
                     <p>Чыныгы көчмөн жашоосун сезип келиңиз.</p>
                     <div class="promo-price">болгону <span>$280</span></div>
                     <div class="promo-buttons">
-                        <button class="btn btn-warning" onclick="openModal()">Бронировать</button>
-                        <button class="btn btn-outline-light" onclick="openModal()">Заявка калтыруу</button>
+                        <button class="btn btn-outline-light btn-open-modal">Заявка калтыруу</button>
                     </div>
                 </div>
             </div>
@@ -113,13 +105,12 @@
         <div class="carousel-item" style="background-image: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1400');">
             <div class="slider-overlay">
                 <div class="promo-card">
-                    <div class="promo-badge">✨ АКЦИЯ: Бүгүн акыркы күн!</div>
+                    <div class="promo-badge"> АКЦИЯ: Бүгүн акыркы күн!</div>
                     <h2>Ысык-Көл жээги</h2>
                     <p>Алтын кум жана тунук суу сизге күтөт.</p>
                     <div class="promo-price">болгону <span>$150</span></div>
                     <div class="promo-buttons">
-                        <button class="btn btn-warning" onclick="openModal()">Бронировать</button>
-                        <button class="btn btn-outline-light" onclick="openModal()">Заявка калтыруу</button>
+                        <button class="btn btn-outline-light btn-open-modal">Заявка калтыруу</button>
                     </div>
                 </div>
             </div>
@@ -139,158 +130,207 @@
 
 
  <!-- BLOK   1-->  
- <div class="container my-5">
-    <h2 class="text-center mb-5">Популярдуу турлар</h2>
+-t<div class="container my-5">
+    <h2 class="section-title text-center mb-5">Популярдуу Турлар</h2>
     
-    <div class="row g-3"> <div class="col-lg-3 col-md-6 col-6">
-            <div class="carda shadow-sm">
-                <div class="img-zoom">
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+        
+        <div class="col">
+            <div class="tour-card shadow-sm">
+                <div class="img-wrapper">
                     <img src="https://kyrtag.kg/upload/iblock/1ab/1ab6e49ca103335dc1ac44d14fc2673a.jpg" alt="Арсланбап">
+                    <div class="tour-duration">3 күн / 2 түн</div>
                 </div>
-                <div class="card-body">
-                    <h5 class="card-title">Арсланбап</h5>
-                    <div class="tour-info">
-                        <span class="info-item">📍 Жалал-Абад</span>
-                        <span class="info-item">📅 15-май</span>
+                <div class="tour-card-body">
+                    <h5 class="tour-title">Арсланбап Релакс</h5>
+                    <p class="tour-desc">Шаркыратмалар жана эң чоң жаңгак токоюна саякат.</p>
+                    <div class="tour-footer">
+                        <span class="tour-price">3 500 с.</span>
+                        <a href="detailed.html" class="tour-btn">Көрүү</a>
                     </div>
-                    <p class="price">3 500 COM</p>
-                    <a href="detailed.html" class="tour-btn">Кененирээк</a>
                 </div>
             </div>
         </div>
 
-        <div class="col-lg-3 col-md-6 col-6">
-            <div class="carda shadow-sm">
-                <div class="img-zoom">
+        <div class="col">
+            <div class="tour-card shadow-sm">
+                <div class="img-wrapper">
                     <img src="https://kg.kabar.kg/site/assets/files/128100/sequence_02_00_03_34_06_still005.jpg" alt="Сары-Челек">
+                    <div class="tour-duration">2 күн / 1 түн</div>
                 </div>
-                <div class="card-body">
-                    <h5 class="card-title">Сары-Челек</h5>
-                    <div class="tour-info">
-                        <span class="info-item">📍 Жалал-Абад</span>
-                        <span class="info-item">📅 20-июнь</span>
+                <div class="tour-card-body">
+                    <h5 class="touritle">Сары-Челек Көлү</h5>
+                    <p class="tour-desc">Тынчтык жана жаратылыштын кооздугуна суктаныңыз.</p>
+                    <div class="tour-footer">
+                        <span class="tour-price">5 000 с.</span>
+                        <a href="detailed.html" class="tour-btn">Көрүү</a>
                     </div>
-                    <p class="price">5 000 COM</p>
-                    <a href="detailed.html" class="tour-btn">Кененирээк</a>
                 </div>
             </div>
         </div>
 
-        <div class="col-lg-3 col-md-6 col-6">
-            <div class="carda shadow-sm">
-                <div class="img-zoom">
+        <div class="col">
+            <div class="tour-card shadow-sm">
+                <div class="img-wrapper">
                     <img src="https://www.kovinov.com/biblioteka/gory-mira/gimalai.jpg" alt="Дубай">
+                    <div class="tour-duration">7 күн / 6 түн</div>
                 </div>
-                <div class="card-body">
-                    <h5 class="card-title">ОАЭ (Дубай)</h5>
-                    <div class="tour-info">
-                        <span class="info-item">📍 Дубай</span>
-                        <span class="info-item">📅 10-июль</span>
+                <div class="tour-card-body">
+                    <h5 class="tour-title">Дубай Шопинг</h5>
+                    <p class="tour-desc">Заманбап архитектура жана чөл үстүндөгү жомок.</p>
+                    <div class="tour-footer">
+                        <span class="tour-price">55 000 с.</span>
+                        <a href="detailed.html" class="tour-btn">Көрүү</a>
                     </div>
-                    <p class="price">55 000 COM</p>
-                    <a href="detailed.html" class="tour-btn">Кененирээк</a>
                 </div>
             </div>
         </div>
 
-        <div class="col-lg-3 col-md-6 col-6">
-            <div class="carda shadow-sm">
-                <div class="img-zoom">
+        <div class="col">
+            <div class="tour-card shadow-sm">
+                <div class="img-wrapper">
                     <img src="https://sputnik.kg/img/102080/70/1020807064_0:0:3888:2592_600x0_80_0_1_5077b09cafb558b3ad259ab169eb769e.jpg" alt="Таиланд">
+                    <div class="tour-duration">10 күн / 9 түн</div>
                 </div>
-                <div class="card-body">
-                    <h5 class="card-title">Таиланд</h5>
-                    <div class="tour-info">
-                        <span class="info-item">📍 Пхукет</span>
-                        <span class="info-item">📅 05-авг</span>
+                <div class="tour-card-body">
+                    <h5 class="tour-title">Таиланд Экзотика</h5>
+                    <p class="tour-desc">Пхукет аралындагы унутулгус океан жээги.</p>
+                    <div class="tour-footer">
+                        <span class="tour-price">48 000 с.</span>
+                        <a href="detailed.html" class="tour-btn">Көрүү</a>
                     </div>
-                    <p class="price">48 000 COM</p>
-                    <a href="detailed.html" class="tour-btn">Кененирээк</a>
                 </div>
             </div>
         </div>
 
     </div>
-
 </div>
+ <!-- BLOK   1 end--> 
 
-<!-- BLOK  start 2--> 
-<div class="container my-5">    
-    <div class="row g-3"> <div class="col-lg-3 col-md-6 col-6">
-        <div class="carda shadow-sm">
-            <div class="img-zoom">
-                <img src="https://kyrtag.kg/upload/iblock/1ab/1ab6e49ca103335dc1ac44d14fc2673a.jpg" alt="Арсланбап">
-            </div>
-            <div class="card-body">
-                <h5 class="card-title">Арсланбап</h5>
-                <div class="tour-info">
-                    <span class="info-item">📍 Жалал-Абад</span>
-                    <span class="info-item">📅 15-май</span>
-                </div>
-                <p class="price">3 500 COM</p>
-                <a href="detailed.html" class="tour-btn">Кененирээк</a>
-            </div>
-        </div>
-    </div>
+<!-- BLOK 2 start -->
+-t<div class="container my-5">
+    <h2 class="section-title text-center mb-5">Популярдуу Турлар</h2>
     
-    <div class="col-lg-3 col-md-6 col-6">
-        <div class="carda shadow-sm">
-            <div class="img-zoom">
-                <img src="https://kg.kabar.kg/site/assets/files/128100/sequence_02_00_03_34_06_still005.jpg" alt="Сары-Челек">
-            </div>
-            <div class="card-body">
-                <h5 class="card-title">Сары-Челек</h5>
-                <div class="tour-info">
-                    <span class="info-item">📍 Жалал-Абад</span>
-                    <span class="info-item">📅 20-июнь</span>
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+        
+        <div class="col">
+            <div class="tour-card shadow-sm">
+                <div class="img-wrapper">
+                    <img src="https://kyrtag.kg/upload/iblock/1ab/1ab6e49ca103335dc1ac44d14fc2673a.jpg" alt="Арсланбап">
+                    <div class="tour-duration">3 күн / 2 түн</div>
                 </div>
-                <p class="price">5 000 COM</p>
-                <a href="detailed.html" class="tour-btn">Кененирээк</a>
+                <div class="tour-card-body">
+                    <h5 class="tour-title">Арсланбап Релакс</h5>
+                    <p class="tour-desc">Шаркыратмалар жана эң чоң жаңгак токоюна саякат.</p>
+                    <div class="tour-footer">
+                        <span class="tour-price">3 500 с.</span>
+                        <a href="detailed.html" class="tour-btn">Көрүү</a>
+                    </div>
+                </div>
             </div>
         </div>
-    </div>
-    
-    <div class="col-lg-3 col-md-6 col-6">
-        <div class="carda shadow-sm">
-            <div class="img-zoom">
-                <img src="https://www.kovinov.com/biblioteka/gory-mira/gimalai.jpg" alt="Дубай">
-            </div>
-            <div class="card-body">
-                <h5 class="card-title">ОАЭ (Дубай)</h5>
-                <div class="tour-info">
-                    <span class="info-item">📍 Дубай</span>
-                    <span class="info-item">📅 10-июль</span>
-                </div>
-                <p class="price">55 000 COM</p>
-                <a href="detailed.html" class="tour-btn">Кененирээк</a>
-            </div>
-        </div>
-    </div>
-    
-    <div class="col-lg-3 col-md-6 col-6">
-        <div class="carda shadow-sm">
-            <div class="img-zoom">
-                <img src="https://sputnik.kg/img/102080/70/1020807064_0:0:3888:2592_600x0_80_0_1_5077b09cafb558b3ad259ab169eb769e.jpg" alt="Таиланд">
-            </div>
-            <div class="card-body">
-                <h5 class="card-title">Таиланд</h5>
-                <div class="tour-info">
-                    <span class="info-item">📍 Пхукет</span>
-                    <span class="info-item">📅 05-авг</span>
-                </div>
-                <p class="price">48 000 COM</p>
-                <a href="detailed.html" class="tour-btn">Кененирээк</a>
-            </div>
-        </div>
-    </div>
 
-    <div class="all-tour-container">
-        <a href="all-tours.html" class="view-all-btn">Бардык турларды көрүү</a>
+        <div class="col">
+            <div class="tour-card shadow-sm">
+                <div class="img-wrapper">
+                    <img src="https://kg.kabar.kg/site/assets/files/128100/sequence_02_00_03_34_06_still005.jpg" alt="Сары-Челек">
+                    <div class="tour-duration">2 күн / 1 түн</div>
+                </div>
+                <div class="tour-card-body">
+                    <h5 class="touritle">Сары-Челек Көлү</h5>
+                    <p class="tour-desc">Тынчтык жана жаратылыштын кооздугуна суктаныңыз.</p>
+                    <div class="tour-footer">
+                        <span class="tour-price">5 000 с.</span>
+                        <a href="detailed.html" class="tour-btn">Көрүү</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="tour-card shadow-sm">
+                <div class="img-wrapper">
+                    <img src="https://www.kovinov.com/biblioteka/gory-mira/gimalai.jpg" alt="Дубай">
+                    <div class="tour-duration">7 күн / 6 түн</div>
+                </div>
+                <div class="tour-card-body">
+                    <h5 class="tour-title">Дубай Шопинг</h5>
+                    <p class="tour-desc">Заманбап архитектура жана чөл үстүндөгү жомок.</p>
+                    <div class="tour-footer">
+                        <span class="tour-price">55 000 с.</span>
+                        <a href="detailed.html" class="tour-btn">Көрүү</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="tour-card shadow-sm">
+                <div class="img-wrapper">
+                    <img src="https://sputnik.kg/img/102080/70/1020807064_0:0:3888:2592_600x0_80_0_1_5077b09cafb558b3ad259ab169eb769e.jpg" alt="Таиланд">
+                    <div class="tour-duration">10 күн / 9 түн</div>
+                </div>
+                <div class="tour-card-body">
+                    <h5 class="tour-title">Таиланд Экзотика</h5>
+                    <p class="tour-desc">Пхукет аралындагы унутулгус океан жээги.</p>
+                    <div class="tour-footer">
+                        <span class="tour-price">48 000 с.</span>
+                        <a href="detailed.html" class="tour-btn">Көрүү</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
     </div>
-    
 </div>
 <!-- BLOK  end 2 --> 
 
+<!-- коментарии -->
+<section class="reviews-section">
+    <div class="container">
+        <div class="review-card shadow-lg">
+            <h2 class="review-title">Отзывы наших клиентов <span>4.8 ★</span></h2>
+            
+            <form action="#">
+                <div class="mb-3">
+                    <label class="form-label">Ваше имя</label>
+                    <input type="text" class="form-control custom-input" placeholder="Введите ваше имя" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label d-block">Ваша оценка:</label>
+                    <div class="star-rating">
+                        <input type="radio" name="stars" id="star-5" value="5">
+                        <label for="star-5">★</label>
+                        <input type="radio" name="stars" id="star-4" value="4">
+                        <label for="star-4">★</label>
+                        <input type="radio" name="stars" id="star-3" value="3">
+                        <label for="star-3">★</label>
+                        <input type="radio" name="stars" id="star-2" value="2">
+                        <label for="star-2">★</label>
+                        <input type="radio" name="stars" id="star-1" value="1">
+                        <label for="star-1">★</label>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Ваш комментарий</label>
+                    <textarea class="form-control custom-input"rows="4" placeholder="Напишите ваше мнение о туре..." required ></textarea >
+                </div>
+
+                <button type="submit" class="btn-send">Опубликовать отзыв</button>
+            </form>
+
+            <div class="divider"></div>
+
+            <div class="text-center">
+                <p class="reviews-count">Уже 23 отзыва от путешественников</p>
+                <a href="all-reviews.html" class="btn-read-more">Читать все комментарии</a>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- коментарии --> 
 
 
 
@@ -316,12 +356,12 @@
                 <p>Ысык-Көл, Арсланбап, Сары-Челек, Ош</p>
             </div>
             <div class="service-item">
-                <div class="service-icon">✈️</div>
+                <div class="service-icon"></div>
                 <h3>Чет өлкөгө турлар</h3>
                 <p>Түркия, Дубай, Казакстан, Россия</p>
             </div>
             <div class="service-item">
-                <div class="service-icon">🚌</div>
+                <div class="service-icon"></div>
                 <h3>Комфорттуу транспорт</h3>
                 <p>Ыңгайлуу автобустар жана тажрыйбалуу айдоочулар</p>
             </div>
@@ -360,6 +400,8 @@
             <h2 class="section-title">Биз картада</h2>
             <div class="map-container">
                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2924.1234567890123!2d73.00000000000001!3d42.00000000000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1234567890abcdef%3A0xabcdef1234567890!2sManas%20Travel%20Office!5e0!3m2!1sen!2skg!4v1700000000000" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
 <!-- about end -->
 
 
@@ -368,11 +410,13 @@
 </div>
 <!-- fon -->
 
-  
+
+<!-- down туйундогу кара   start-->
 <footer class="footer">
     <div class="container">
-        <div class="row g-4">
-            <div class="col-md-4">
+        <div class="row g-4 text-center justify-content-center">
+            
+            <div class="col-md-4 d-flex flex-column align-items-center">
                 <h3 class="logo-footer">Manas Travel</h3>
                 <p>Жалал-Абаддагы ишенимдүү агенттик. Дүйнөнү биз менен ачыңыз.</p>
                 <div class="footer-socials">
@@ -380,24 +424,144 @@
                     <a href="#" class="social-icon">WhatsApp</a>
                 </div>
             </div>
-            <div class="col-md-4 text-md-center">
-                <h5>Байланыш</h5>
+
+            <div class="col-md-4">
+                <h5 class="footer-heading">Байланыш</h5>
                 <p>📞 +996 553 414 929</p>
                 <p>📍 Жалал-Абад ш., Ленин көчөсү</p>
             </div>
-            <div class="col-md-4 text-md-end">
-                <h5>Иштөө убактысы</h5>
+
+            <div class="col-md-4">
+                <h5 class="footer-heading">Иштөө убактысы</h5>
                 <p>Дүйшөмбү - Ишемби: 09:00 - 18:00</p>
                 <p>© 2026 Бардык укуктар корголгон.</p>
             </div>
+            
         </div>
     </div>
 </footer>
-
 <!-- down туйундогу кара   end-->
 
 
+
 <!-- заявка -->
+<div id="bookingModal" class="modal-overlay">
+    <div class="modal-card-premium">
+        <button class="close-modal" id="closeModal">&times;</button>
+        
+        <div class="modal-body-grid">
+            <div class="modal-info-side">
+                <div class="modal-header-text">
+                    <span class="m-badge">⭐ Лучший выбор 2026</span>
+                    <h2>Путешествуй с <br><span>Manas Travel</span></h2>
+                    <p>Заполните форму, и мы создадим для вас тур мечты за 15 минут.</p>
+                </div>
+
+                <div class="modal-details">
+                    <div class="detail-item">
+                        <div class="d-icon">📍</div>
+                        <div class="d-text">
+                            <h6>Локации</h6>
+                            <p>Арсланбап, Сары-Челек, Сон-Куль и др.</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="d-icon">🚐</div>
+                        <div class="d-text">
+                            <h6>Сервис</h6>
+                            <p>Трансфер, гид, питание и снаряжение включены.</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="d-icon">💎</div>
+                        <div class="d-text">
+                            <h6>Гарантия</h6>
+                            <p>100% безопасность и страховка каждого туриста.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-contact-footer">
+                    <span>Есть вопросы? Звоните:</span>
+                    <a href="tel:+996553414929">+996 (553) 414-929</a>
+                </div>
+            </div>
+
+            <div class="modal-form-side">
+                <form class="p-form">
+                    <h4 class="mb-4 fw-bold">Параметры поездки</h4>
+                    
+                    <div class="p-input-group">
+                        <label>Выберите направление</label>
+                        <select class="p-input">
+                            <option>Арсланбап — Ореховый рай</option>
+                            <option>Сары-Челек — 7 озёр</option>
+                            <option>Соң-Көл — Жизнь кочевника</option>
+                            <option>Ысык-Көл — Золотые пески</option>
+                        </select>
+                    </div>
+
+                    <div class="p-input-row">
+                        <div class="p-input-group">
+                            <label>Дата выезда</label>
+                            <input type="date" class="p-input">
+                        </div>
+                        <div class="p-input-group">
+                            <label>Человек</label>
+                            <input type="number" class="p-input" value="1" min="1">
+                        </div>
+                    </div>
+
+                    <div class="p-input-group">
+                        <label>Ваше имя</label>
+                        <input type="text" class="p-input" placeholder="Введите имя">
+                    </div>
+
+                    <div class="p-input-group">
+                        <label>Номер телефона (WhatsApp)</label>
+                        <input type="tel" class="p-input" placeholder="+996 ___ ___ ___">
+                    </div>
+
+                    <button type="submit" class="btn-p-submit">Отправить заявку</button>
+                    <p class="p-secure-text">🔒 Ваши данные в безопасности</p>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- заявка -->
+<script>
+    // 1. Модалканы өзүнүн IDси менен табабыз
+    const modal = document.getElementById('bookingModal');
+    
+    // 2. Бардык "Заявка калтыруу" баскычтарын класс аркылуу табабыз
+    const openBtns = document.querySelectorAll('.btn-open-modal'); 
+    
+    // 3. Жабуу баскычы (X)
+    const closeBtn = document.getElementById('closeModal');
+
+    // Ачуу функциясы
+    openBtns.forEach(btn => {
+        btn.addEventListener('click', function(e) {
+            e.preventDefault();
+            modal.style.display = 'flex'; // Модалканы көрсөтүү
+        });
+    });
+
+    // Жабуу функциясы (X баскычы)
+    closeBtn.onclick = function() {
+        modal.style.display = 'none';
+    }
+
+    // Сыртты басканда жабуу
+    window.onclick = function(event) {
+        if (event.target == modal) {
+            modal.style.display = 'none';
+        }
+    }
+</script>
+
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-</body>
+</body>   
 </html>
